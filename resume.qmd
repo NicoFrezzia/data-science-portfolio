@@ -1,89 +1,103 @@
+
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: "Nicholas Frezzia | Resume"
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Nicholas Frezzia
+
+Software Engineer | Computer Science Student | Entrepreneur
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:frezzia1629@gmail.com">Email</a>
+| <a href="https://www.linkedin.com/in/nicholas-frezzia">LinkedIn</a>
+| <a href="https://github.com/NicoFrezzia">GitHub</a>
 </div>
-
 
 ## Currently
 
-Standing on the shoulders of giants
+Software Engineer at The Church of Jesus Christ of Latter-day Saints and Computer Science student at Brigham Young University–Idaho.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Software engineering, cloud infrastructure, full-stack development, automation, and software testing.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected April 2028`
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+__Brigham Young University–Idaho__
 
-- Sizar
+Bachelor of Science in Computer Science
 
-`1667 - death`
-__Trinity College, Cambridge__
+- GPA: 4.00/4.00
+- AWS Certified Cloud Practitioner
 
-- Fellow
+## Technical Skills
 
+**Languages & Frameworks:** TypeScript, JavaScript, Python, C#/.NET, Java, Node.js, React, Next.js, React Native
 
+**Cloud & DevOps:** Azure Functions, Service Bus, Entra ID, Key Vault, AWS Lambda, API Gateway, SQS, IAM/KMS, Terraform, Azure Pipelines, Docker, Git
 
-## Awards
+**Testing & Observability:** Playwright, Vitest, pytest, axe-core, CloudWatch, Application Insights
 
-`2012`
-President, *Royal Society*, London, UK
+**Spoken Languages:** English, Spanish, French
 
-Associate, *French Academy of Science*, Paris, France
+## Professional Experience
 
+`September 2026 – Present`
 
+__Software Engineer__
 
-## Publications
+The Church of Jesus Christ of Latter-day Saints
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+- Built a secure API integration between Power Platform and Azure Functions using Entra ID token validation.
+- Resolved four deployment infrastructure issues and successfully deployed a service into production.
+- Built an event-driven job system using Azure Service Bus and Durable Functions with over 120 tests.
+- Investigated and resolved production infrastructure incidents.
+- Identified and addressed security defects before production releases.
+- Shipped 22 pull requests in five weeks, authored an accepted architecture decision record, and reviewed 17 teammates' pull requests.
 
-### Journals
+`January 2026 – September 2026`
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+__Software Engineer in Test Intern__
 
-`1669`
-Lectiones opticæ.
+The Church of Jesus Christ of Latter-day Saints
 
-etc. etc. etc.
+- Reduced report response time by 42% through AWS Lambda response streaming.
+- Improved cloud security through least-privilege IAM/KMS configurations and secure API key management.
+- Authored 46 pull requests and completed over 200 code reviews across a platform serving approximately 18 million users.
+- Supported 33 production releases through smoke testing and CloudWatch monitoring.
+- Built over 30 Playwright and Vitest test suites.
+- Contributed to React features, accessibility improvements, and localization into seven or more languages.
 
-### Patents
+`January 2025 – January 2026`
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+__Software Developer__
 
+Brigham Young University–Idaho
 
-## Occupation
+- Engineered a real-time reporting system using Genesys and TeamDynamix APIs, delivering reports and Power BI dashboards to over 15,000 users.
+- Automated cross-department workflows using Node.js and REST APIs, saving an estimated 5,000 hours annually.
+- Identified and redesigned a failing onboarding automation.
 
-`1600`
-__Royal Mint__, London
+## Personal Projects
 
-- Warden
-- Minted coins
+### Daily Disciple
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+__Co-Founder / Engineer__
 
+- Co-founded, developed, and sold a cross-platform iOS and Android application.
+- Built using React Native, TypeScript, and Expo.
+- Developed over 20 screens and 15 reusable components.
 
+### Red Lake Studio
 
-<!-- ### Footer
+__Co-Founder__
 
-Last updated: May 2013 -->
+- Co-founded a web development studio providing website development and ongoing monthly support.
+- Successfully launched over eight customer websites.
+
+## Certifications
+
+- AWS Certified Cloud Practitioner

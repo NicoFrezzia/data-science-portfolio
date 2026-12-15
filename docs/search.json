@@ -1,131 +1,5 @@
 [
   {
-    "objectID": "story_telling.html",
-    "href": "story_telling.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project2.html",
-    "href": "Story_Telling/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
-  },
-  {
-    "objectID": "resume.html#currently",
-    "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
-  },
-  {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
-  },
-  {
-    "objectID": "resume.html#awards",
-    "href": "resume.html#awards",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France"
-  },
-  {
-    "objectID": "resume.html#publications",
-    "href": "resume.html#publications",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001"
-  },
-  {
-    "objectID": "resume.html#occupation",
-    "href": "resume.html#occupation",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
-  },
-  {
-    "objectID": "Machine_Learning/project3.html",
-    "href": "Machine_Learning/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "full_stack.html",
-    "href": "full_stack.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "full_stack.html#title-2-header",
-    "href": "full_stack.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project1.html",
-    "href": "Full_Stack/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 1"
-    ]
-  },
-  {
     "objectID": "competition.html",
     "href": "competition.html",
     "title": "about me",
@@ -145,17 +19,6 @@
     "crumbs": [
       "Competitions",
       "Competition"
-    ]
-  },
-  {
-    "objectID": "Competition/project2.html",
-    "href": "Competition/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competitions",
-      "Project 2"
     ]
   },
   {
@@ -181,14 +44,191 @@
     ]
   },
   {
-    "objectID": "Cleansing_Exploration/project2.html",
-    "href": "Cleansing_Exploration/project2.html",
+    "objectID": "Full_Stack/project1.html",
+    "href": "Full_Stack/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Competition/project2.html",
+    "href": "Competition/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competitions",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project3.html",
+    "href": "Cleansing_Exploration/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Data Exploration",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project1.html",
+    "href": "Cleansing_Exploration/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "ml.html",
+    "href": "ml.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Machine Learning"
+    ]
+  },
+  {
+    "objectID": "ml.html#title-2-header",
+    "href": "ml.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Machine Learning"
+    ]
+  },
+  {
+    "objectID": "Machine_Learning/project3.html",
+    "href": "Machine_Learning/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Machine_Learning/project1.html",
+    "href": "Machine_Learning/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Nicholas Frezzia | Resume",
+    "section": "",
+    "text": "Software Engineer | Computer Science Student | Entrepreneur\n\nEmail | LinkedIn | GitHub\n\n\n\nSoftware Engineer at The Church of Jesus Christ of Latter-day Saints and Computer Science student at Brigham Young University–Idaho.\n\n\nSoftware engineering, cloud infrastructure, full-stack development, automation, and software testing.\n\n\n\n\nExpected April 2028\nBrigham Young University–Idaho\nBachelor of Science in Computer Science\n\nGPA: 4.00/4.00\nAWS Certified Cloud Practitioner\n\n\n\n\nLanguages & Frameworks: TypeScript, JavaScript, Python, C#/.NET, Java, Node.js, React, Next.js, React Native\nCloud & DevOps: Azure Functions, Service Bus, Entra ID, Key Vault, AWS Lambda, API Gateway, SQS, IAM/KMS, Terraform, Azure Pipelines, Docker, Git\nTesting & Observability: Playwright, Vitest, pytest, axe-core, CloudWatch, Application Insights\nSpoken Languages: English, Spanish, French\n\n\n\nSeptember 2026 – Present\nSoftware Engineer\nThe Church of Jesus Christ of Latter-day Saints\n\nBuilt a secure API integration between Power Platform and Azure Functions using Entra ID token validation.\nResolved four deployment infrastructure issues and successfully deployed a service into production.\nBuilt an event-driven job system using Azure Service Bus and Durable Functions with over 120 tests.\nInvestigated and resolved production infrastructure incidents.\nIdentified and addressed security defects before production releases.\nShipped 22 pull requests in five weeks, authored an accepted architecture decision record, and reviewed 17 teammates’ pull requests.\n\nJanuary 2026 – September 2026\nSoftware Engineer in Test Intern\nThe Church of Jesus Christ of Latter-day Saints\n\nReduced report response time by 42% through AWS Lambda response streaming.\nImproved cloud security through least-privilege IAM/KMS configurations and secure API key management.\nAuthored 46 pull requests and completed over 200 code reviews across a platform serving approximately 18 million users.\nSupported 33 production releases through smoke testing and CloudWatch monitoring.\nBuilt over 30 Playwright and Vitest test suites.\nContributed to React features, accessibility improvements, and localization into seven or more languages.\n\nJanuary 2025 – January 2026\nSoftware Developer\nBrigham Young University–Idaho\n\nEngineered a real-time reporting system using Genesys and TeamDynamix APIs, delivering reports and Power BI dashboards to over 15,000 users.\nAutomated cross-department workflows using Node.js and REST APIs, saving an estimated 5,000 hours annually.\nIdentified and redesigned a failing onboarding automation.\n\n\n\n\n\n\nCo-Founder / Engineer\n\nCo-founded, developed, and sold a cross-platform iOS and Android application.\nBuilt using React Native, TypeScript, and Expo.\nDeveloped over 20 screens and 15 reusable components.\n\n\n\n\nCo-Founder\n\nCo-founded a web development studio providing website development and ongoing monthly support.\nSuccessfully launched over eight customer websites.\n\n\n\n\n\n\nAWS Certified Cloud Practitioner"
+  },
+  {
+    "objectID": "resume.html#currently",
+    "href": "resume.html#currently",
+    "title": "Nicholas Frezzia | Resume",
+    "section": "",
+    "text": "Software Engineer at The Church of Jesus Christ of Latter-day Saints and Computer Science student at Brigham Young University–Idaho.\n\n\nSoftware engineering, cloud infrastructure, full-stack development, automation, and software testing."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Nicholas Frezzia | Resume",
+    "section": "",
+    "text": "Expected April 2028\nBrigham Young University–Idaho\nBachelor of Science in Computer Science\n\nGPA: 4.00/4.00\nAWS Certified Cloud Practitioner"
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Nicholas Frezzia | Resume",
+    "section": "",
+    "text": "Languages & Frameworks: TypeScript, JavaScript, Python, C#/.NET, Java, Node.js, React, Next.js, React Native\nCloud & DevOps: Azure Functions, Service Bus, Entra ID, Key Vault, AWS Lambda, API Gateway, SQS, IAM/KMS, Terraform, Azure Pipelines, Docker, Git\nTesting & Observability: Playwright, Vitest, pytest, axe-core, CloudWatch, Application Insights\nSpoken Languages: English, Spanish, French"
+  },
+  {
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "Nicholas Frezzia | Resume",
+    "section": "",
+    "text": "September 2026 – Present\nSoftware Engineer\nThe Church of Jesus Christ of Latter-day Saints\n\nBuilt a secure API integration between Power Platform and Azure Functions using Entra ID token validation.\nResolved four deployment infrastructure issues and successfully deployed a service into production.\nBuilt an event-driven job system using Azure Service Bus and Durable Functions with over 120 tests.\nInvestigated and resolved production infrastructure incidents.\nIdentified and addressed security defects before production releases.\nShipped 22 pull requests in five weeks, authored an accepted architecture decision record, and reviewed 17 teammates’ pull requests.\n\nJanuary 2026 – September 2026\nSoftware Engineer in Test Intern\nThe Church of Jesus Christ of Latter-day Saints\n\nReduced report response time by 42% through AWS Lambda response streaming.\nImproved cloud security through least-privilege IAM/KMS configurations and secure API key management.\nAuthored 46 pull requests and completed over 200 code reviews across a platform serving approximately 18 million users.\nSupported 33 production releases through smoke testing and CloudWatch monitoring.\nBuilt over 30 Playwright and Vitest test suites.\nContributed to React features, accessibility improvements, and localization into seven or more languages.\n\nJanuary 2025 – January 2026\nSoftware Developer\nBrigham Young University–Idaho\n\nEngineered a real-time reporting system using Genesys and TeamDynamix APIs, delivering reports and Power BI dashboards to over 15,000 users.\nAutomated cross-department workflows using Node.js and REST APIs, saving an estimated 5,000 hours annually.\nIdentified and redesigned a failing onboarding automation."
+  },
+  {
+    "objectID": "resume.html#personal-projects",
+    "href": "resume.html#personal-projects",
+    "title": "Nicholas Frezzia | Resume",
+    "section": "",
+    "text": "Co-Founder / Engineer\n\nCo-founded, developed, and sold a cross-platform iOS and Android application.\nBuilt using React Native, TypeScript, and Expo.\nDeveloped over 20 screens and 15 reusable components.\n\n\n\n\nCo-Founder\n\nCo-founded a web development studio providing website development and ongoing monthly support.\nSuccessfully launched over eight customer websites."
+  },
+  {
+    "objectID": "resume.html#certifications",
+    "href": "resume.html#certifications",
+    "title": "Nicholas Frezzia | Resume",
+    "section": "",
+    "text": "AWS Certified Cloud Practitioner"
+  },
+  {
+    "objectID": "Story_Telling/project3.html",
+    "href": "Story_Telling/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html",
+    "href": "Story_Telling/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project2.html",
+    "href": "Story_Telling/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
       "Project 2"
+    ]
+  },
+  {
+    "objectID": "exploration.html",
+    "href": "exploration.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "exploration.html#title-2-header",
+    "href": "exploration.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
     ]
   },
   {
@@ -212,35 +252,58 @@
     ]
   },
   {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
+    "objectID": "Machine_Learning/project2.html",
+    "href": "Machine_Learning/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Nico Frezzia",
+    "section": "",
+    "text": "I am a Computer Science student at Brigham Young University-Idaho with interests in software engineering, data science, artificial intelligence, and automation.\nThis portfolio showcases my technical skills, professional experience, and personal projects."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Nico Frezzia",
+    "section": "",
+    "text": "I am a Computer Science student at Brigham Young University-Idaho with interests in software engineering, data science, artificial intelligence, and automation.\nThis portfolio showcases my technical skills, professional experience, and personal projects."
+  },
+  {
+    "objectID": "story_telling.html",
+    "href": "story_telling.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "story_telling.html#title-2-header",
+    "href": "story_telling.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project2.html",
+    "href": "Cleansing_Exploration/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Data Exploration",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Exploration",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project2.html",
-    "href": "Cleansing_Projects/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
       "Project 2"
     ]
   },
@@ -267,26 +330,6 @@
     ]
   },
   {
-    "objectID": "exploration.html",
-    "href": "exploration.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
     "objectID": "Full_Stack/project2.html",
     "href": "Full_Stack/project2.html",
     "title": "Client Report - [Insert Project Title]",
@@ -298,70 +341,34 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
+    "objectID": "Cleansing_Projects/project2.html",
+    "href": "Cleansing_Projects/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Machine Learning",
+      "Data Cleansing",
       "Project 2"
     ]
   },
   {
-    "objectID": "ml.html",
-    "href": "ml.html",
+    "objectID": "full_stack.html",
+    "href": "full_stack.html",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
-      "Machine Learning"
+      "Full Stack"
     ]
   },
   {
-    "objectID": "ml.html#title-2-header",
-    "href": "ml.html#title-2-header",
+    "objectID": "full_stack.html#title-2-header",
+    "href": "full_stack.html#title-2-header",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
-      "Machine Learning"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 3"
+      "Full Stack"
     ]
   }
 ]

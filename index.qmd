@@ -1,10 +1,12 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "Nico Frezzia"
 ---
 
-# Title 1 Header
-## Title 2 Header
+## About Me
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+I am a Computer Science student at Brigham Young
+University-Idaho with interests in software engineering,
+data science, artificial intelligence, and automation.
+
+This portfolio showcases my technical skills,
+professional experience, and personal projects.
